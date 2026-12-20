@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<application-state>
+  <context id="">
+    <application id="org.gnome.Ptyxis.desktop" score="52791.5" last-seen="1797791288"/>
+    <application id="org.gnome.Nautilus.desktop" score="19.5" last-seen="1797055037"/>
+    <application id="org.gnome.TextEditor.desktop" score="61.5" last-seen="1797055119"/>
+    <application id="org.gnome.Loupe.desktop" score="30" last-seen="1797052678"/>
+  </context>
+</application-state>
